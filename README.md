@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=202612190900">
-  <img alt="Alok Choudhary, B.Tech student at IISER Bhopal and Research Consultant at WorldQuant BRAIN" src="assets/header-light.svg?v=202612190900" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=202612190923">
+  <img alt="Alok Choudhary, B.Tech student at IISER Bhopal and Research Consultant at WorldQuant BRAIN" src="assets/header-light.svg?v=202612190923" width="100%">
 </picture>
 
 ### About
@@ -30,12 +30,12 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg?v=202612190900">
-    <img alt="GitHub activity for the last year" src="assets/telemetry-light.svg?v=202612190900" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg?v=202612190923">
+    <img alt="GitHub activity for the last year" src="assets/telemetry-light.svg?v=202612190923" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=202612190900">
-    <img alt="Top languages across public repositories" src="assets/languages-light.svg?v=202612190900" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=202612190923">
+    <img alt="Top languages across public repositories" src="assets/languages-light.svg?v=202612190923" width="49%">
   </picture>
 </p>
 
@@ -43,8 +43,8 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 <summary>Contribution snake</summary>
 <br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=202612190900">
-  <img alt="Contribution graph eaten by a snake" src="assets/snake-light.svg?v=202612190900" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=202612190923">
+  <img alt="Contribution graph eaten by a snake" src="assets/snake-light.svg?v=202612190923" width="100%">
 </picture>
 </details>
 

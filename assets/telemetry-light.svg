@@ -4,9 +4,9 @@
   <line x1="20" y1="44" x2="450" y2="44" stroke="#e3deec"/>
   
   <text x="20" y="62" font-size="12" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">commits (1y)</text>
-  <text x="450" y="62" font-size="12" font-weight="600" text-anchor="end" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">12</text>
+  <text x="450" y="62" font-size="12" font-weight="600" text-anchor="end" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">16</text>
   <text x="20" y="83" font-size="12" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">contributions (1y)</text>
-  <text x="450" y="83" font-size="12" font-weight="600" text-anchor="end" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">16</text>
+  <text x="450" y="83" font-size="12" font-weight="600" text-anchor="end" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">20</text>
   <text x="20" y="104" font-size="12" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">public repos</text>
   <text x="450" y="104" font-size="12" font-weight="600" text-anchor="end" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">3</text>
   <text x="20" y="125" font-size="12" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">stars earned</text>
