@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="230" viewBox="0 0 470 230" role="img" aria-label="Top languages for shinmenxd">
+  <rect width="470" height="230" rx="12" fill="#faf9fc" stroke="#e3deec"/>
+  <text x="20" y="32" font-size="12.5" font-weight="600" fill="#5f4b94" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">$ tokei --sort bytes <tspan fill="#b07f5f">top languages</tspan></text>
+  <line x1="20" y1="44" x2="450" y2="44" stroke="#e3deec"/>
+  
+  <text x="20" y="66" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">TypeScript</text>
+  <rect x="130" y="57" width="240" height="8" rx="4" fill="#efecf5"/>
+  <rect x="130" y="57" width="100" height="8" rx="4" fill="#b07f5f"/>
+  <text x="450" y="66" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">41.6%</text>
+  <text x="20" y="90" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">JavaScript</text>
+  <rect x="130" y="81" width="240" height="8" rx="4" fill="#efecf5"/>
+  <rect x="130" y="81" width="65" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="90" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">27.2%</text>
+  <text x="20" y="114" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">CSS</text>
+  <rect x="130" y="105" width="240" height="8" rx="4" fill="#efecf5"/>
+  <rect x="130" y="105" width="45" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="114" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">18.8%</text>
+  <text x="20" y="138" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">HTML</text>
+  <rect x="130" y="129" width="240" height="8" rx="4" fill="#efecf5"/>
+  <rect x="130" y="129" width="22" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="138" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">9.1%</text>
+  <text x="20" y="162" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">PowerShell</text>
+  <rect x="130" y="153" width="240" height="8" rx="4" fill="#efecf5"/>
+  <rect x="130" y="153" width="8" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="162" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">3.1%</text>
+  <text x="20" y="186" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Dockerfile</text>
+  <rect x="130" y="177" width="240" height="8" rx="4" fill="#efecf5"/>
+  <rect x="130" y="177" width="4" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="186" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">0.1%</text>
+  <text x="450" y="214" font-size="10.5" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">synced 2026-12-19 08:37 UTC</text>
+</svg>
