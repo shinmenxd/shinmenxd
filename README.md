@@ -9,7 +9,12 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 
 - **Researching:** **TDAM** (real-time AI voice-cloning impersonation detection) &amp; systematic alpha signals via **WorldQuant BRAIN**.
 - **Building:** [wthme](https://github.com/shinmenxd/wthme), a shared Pomodoro study app with focus rooms, live presence, chat, WebRTC voice calls, and learning logs.
-- **Highlights:** Global Rank 1 – WorldQuant BRAIN Power Pool Alphas ($600 stipend) · WorldQuant IQC 2026 Stage 2 Rank 194 (India Rank 40) · IIT Guwahati Summer Analytics (Top 25%).
+
+<p>
+  <img alt="WorldQuant Power Pool Global Rank 1" src="https://img.shields.io/badge/WorldQuant%20Power%20Pool-Global%20Rank%201-e8c3a5?style=flat-square&labelColor=131117">
+  <img alt="WorldQuant IQC 2026 Top 2%" src="https://img.shields.io/badge/WorldQuant%20IQC%202026-Top%202%25%20(Rank%20194)-6f5ba6?style=flat-square&labelColor=131117">
+  <img alt="IIT Guwahati Summer Analytics Top 25%" src="https://img.shields.io/badge/IIT%20Guwahati-Top%2025%25%20Analytics-6f5ba6?style=flat-square&labelColor=131117">
+</p>
 
 ---
 
