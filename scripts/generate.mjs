@@ -67,10 +67,10 @@ function esc(str) {
 }
 
 function renderPixelWordmark(word, theme, startX, startY) {
-  const cell = 6;
+  const cell = 5;
   const gap = 2;
   const step = cell + gap;
-  const charGap = 10;
+  const charGap = 7;
   let cx = startX;
   const rects = [];
 
@@ -91,7 +91,7 @@ function renderPixelWordmark(word, theme, startX, startY) {
         }
       }
     }
-    cx += 5 * step + charGap;
+    cx += 5 * step - gap + charGap;
   }
   return rects.join("\n    ");
 }
@@ -100,15 +100,15 @@ function renderHeader(theme) {
   const w = 1000;
   const h = 240;
   const dots = [];
-  for (let x = 24; x < 344; x += 16) {
+  for (let x = 24; x < 316; x += 16) {
     for (let y = 24; y < h - 20; y += 16) {
       dots.push(`<circle cx="${x}" cy="${y}" r="1" fill="${theme.grid}"/>`);
     }
   }
 
-  const wordmark = renderPixelWordmark(PROFILE.wordmark, theme, 32, 92);
+  const wordmark = renderPixelWordmark(PROFILE.wordmark, theme, 28, 96);
 
-  const infoX = 382;
+  const infoX = 360;
   const rowsSvg = PROFILE.rows
     .map(([k, v], i) => {
       const y = 104 + i * 32;
@@ -130,7 +130,7 @@ function renderHeader(theme) {
   <g>
     ${wordmark}
   </g>
-  <line x1="354" y1="28" x2="354" y2="${h - 28}" stroke="${theme.border}" stroke-dasharray="3 4"/>
+  <line x1="330" y1="28" x2="330" y2="${h - 28}" stroke="${theme.border}" stroke-dasharray="3 4"/>
   <text x="${infoX}" y="62" font-size="26" font-weight="700" fill="${theme.text}" font-family="${FONT_STACK}">${esc(PROFILE.displayName)} <tspan font-size="17" font-weight="400" fill="${theme.accent2}">${esc(PROFILE.handle)}</tspan></text>
   ${rowsSvg}
 </svg>`;
