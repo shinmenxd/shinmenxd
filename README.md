@@ -10,10 +10,18 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 - **Researching:** **TDAM** (real-time AI voice-cloning impersonation detection) &amp; systematic alpha signals via **WorldQuant BRAIN**.
 - **Building:** [wthme](https://github.com/shinmenxd/wthme), a shared Pomodoro study app with focus rooms, live presence, chat, WebRTC voice calls, and learning logs.
 
+---
+
+### 🏆 Achievements &amp; Recognition
+
+> [!IMPORTANT]
+> **🥇 Global Rank 1 — WorldQuant BRAIN Power Pool Alphas (Theme 1, Aug–Sep 2026)**
+> Secured **1st place globally** on the GLB/D1 Liquid Power Pool leaderboard · Awarded **$600 stipend**
+
 <p>
-  <img alt="WorldQuant Power Pool Global Rank 1" src="https://img.shields.io/badge/WorldQuant%20Power%20Pool-Global%20Rank%201-e8c3a5?style=flat-square&labelColor=131117">
-  <img alt="WorldQuant IQC 2026 Top 2%" src="https://img.shields.io/badge/WorldQuant%20IQC%202026-Top%202%25%20(Rank%20194)-6f5ba6?style=flat-square&labelColor=131117">
-  <img alt="IIT Guwahati Summer Analytics Top 25%" src="https://img.shields.io/badge/IIT%20Guwahati-Top%2025%25%20Analytics-6f5ba6?style=flat-square&labelColor=131117">
+  <img alt="Global Rank 1" src="https://img.shields.io/badge/%F0%9F%8F%86%20Global%20Rank%201-WorldQuant%20Power%20Pool%20(%24600)-f59e0b?style=for-the-badge&labelColor=131117">
+  <img alt="WorldQuant IQC 2026 Top 2%" src="https://img.shields.io/badge/%F0%9F%8C%90%20Top%202%25%20Globally-IQC%202026%20(Rank%20194%20%7C%20India%2040)-8b5cf6?style=for-the-badge&labelColor=131117">
+  <img alt="IIT Guwahati Top 25%" src="https://img.shields.io/badge/%F0%9F%8E%93%20Top%2025%25%20Merit-IIT%20Guwahati%20Analytics-10b981?style=for-the-badge&labelColor=131117">
 </p>
 
 ---
