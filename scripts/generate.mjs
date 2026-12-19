@@ -10,9 +10,9 @@ const PROFILE = {
   wordmark: "SHINMEN",
   rows: [
     ["role", "B.Tech @ IISER Bhopal · ML, AI & Quant Research"],
-    ["now", "Alpha Research @ WorldQuant BRAIN"],
-    ["stack", "Python · TypeScript · PyTorch · Pandas · Next.js"],
-    ["base", "India"],
+    ["now", "Research Consultant @ WorldQuant BRAIN"],
+    ["stack", "Python · PyTorch · LightGBM · SQL · ace_lib"],
+    ["base", "Bhopal, India"],
   ],
 };
 
