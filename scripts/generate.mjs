@@ -9,7 +9,7 @@ const PROFILE = {
   handle: `@${USERNAME}`,
   wordmark: "SHINMEN",
   rows: [
-    ["role", "B.Tech @ IISER Bhopal · ML, AI & Quant Research"],
+    ["role", "B.Tech @ IISER Bhopal · ML, Speech AI & Quant"],
     ["now", "Research Consultant @ WorldQuant BRAIN"],
     ["stack", "Python · PyTorch · LightGBM · SQL · ace_lib"],
     ["base", "Bhopal, India"],
@@ -97,24 +97,24 @@ function renderPixelWordmark(word, theme, startX, startY) {
 }
 
 function renderHeader(theme) {
-  const w = 960;
-  const h = 210;
+  const w = 1000;
+  const h = 240;
   const dots = [];
-  for (let x = 24; x < 380; x += 16) {
+  for (let x = 24; x < 344; x += 16) {
     for (let y = 24; y < h - 20; y += 16) {
       dots.push(`<circle cx="${x}" cy="${y}" r="1" fill="${theme.grid}"/>`);
     }
   }
 
-  const wordmark = renderPixelWordmark(PROFILE.wordmark, theme, 36, 76);
+  const wordmark = renderPixelWordmark(PROFILE.wordmark, theme, 32, 92);
 
-  const infoX = 420;
+  const infoX = 382;
   const rowsSvg = PROFILE.rows
     .map(([k, v], i) => {
-      const y = 84 + i * 26;
+      const y = 104 + i * 32;
       return `
-    <text x="${infoX}" y="${y}" font-size="13" fill="${theme.accent}" font-family="${FONT_STACK}">${esc(k.padEnd(9, " "))} ::</text>
-    <text x="${infoX + 105}" y="${y}" font-size="13" fill="${theme.text}" font-family="${FONT_STACK}">${esc(v)}</text>`;
+    <text x="${infoX}" y="${y}" font-size="16" fill="${theme.accent}" font-family="${FONT_STACK}">${esc(k.padEnd(6, " "))} ::</text>
+    <text x="${infoX + 98}" y="${y}" font-size="16" fill="${theme.text}" font-family="${FONT_STACK}">${esc(v)}</text>`;
     })
     .join("");
 
@@ -130,8 +130,8 @@ function renderHeader(theme) {
   <g>
     ${wordmark}
   </g>
-  <line x1="392" y1="28" x2="392" y2="${h - 28}" stroke="${theme.border}" stroke-dasharray="3 4"/>
-  <text x="${infoX}" y="52" font-size="20" font-weight="700" fill="${theme.text}" font-family="${FONT_STACK}">${esc(PROFILE.displayName)} <tspan font-size="14" font-weight="400" fill="${theme.accent2}">${esc(PROFILE.handle)}</tspan></text>
+  <line x1="354" y1="28" x2="354" y2="${h - 28}" stroke="${theme.border}" stroke-dasharray="3 4"/>
+  <text x="${infoX}" y="62" font-size="26" font-weight="700" fill="${theme.text}" font-family="${FONT_STACK}">${esc(PROFILE.displayName)} <tspan font-size="17" font-weight="400" fill="${theme.accent2}">${esc(PROFILE.handle)}</tspan></text>
   ${rowsSvg}
 </svg>`;
 }
