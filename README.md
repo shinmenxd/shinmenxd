@@ -60,5 +60,6 @@ I'm **Alok**, a second-year **B.Tech** student at **IISER Bhopal** focused on **
 
 <p>
   <a href="https://github.com/shinmenxd"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-shinmenxd-6f5ba6?style=flat-square&logo=github&logoColor=e8c3a5&labelColor=131117"></a>
+  <a href="https://www.linkedin.com/in/alok-choudhary-6a4296387"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-alok--choudhary-6f5ba6?style=flat-square&logo=linkedin&logoColor=e8c3a5&labelColor=131117"></a>
   <a href="https://github.com/shinmenxd/Portfolio-"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-IISER%20Bhopal-6f5ba6?style=flat-square&labelColor=131117"></a>
 </p>
