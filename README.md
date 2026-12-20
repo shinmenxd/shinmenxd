@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=202612200919">
-  <img alt="Alok Choudhary, B.Tech student at IISER Bhopal and Research Consultant at WorldQuant BRAIN" src="assets/header-light.svg?v=202612200919" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=202612190915">
+  <img alt="Alok Choudhary, B.Tech student at IISER Bhopal and Research Consultant at WorldQuant BRAIN" src="assets/header-light.svg?v=202612190915" width="100%">
 </picture>
 
 ### About
@@ -30,12 +30,12 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg?v=202612200919">
-    <img alt="GitHub activity for the last year" src="assets/telemetry-light.svg?v=202612200919" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg?v=202612190915">
+    <img alt="GitHub activity for the last year" src="assets/telemetry-light.svg?v=202612190915" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=202612200919">
-    <img alt="Top languages across public repositories" src="assets/languages-light.svg?v=202612200919" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=202612190915">
+    <img alt="Top languages across public repositories" src="assets/languages-light.svg?v=202612190915" width="49%">
   </picture>
 </p>
 
@@ -43,8 +43,8 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 <summary>Contribution snake</summary>
 <br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=202612200919">
-  <img alt="Contribution graph eaten by a snake" src="assets/snake-light.svg?v=202612200919" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=202612190915">
+  <img alt="Contribution graph eaten by a snake" src="assets/snake-light.svg?v=202612190915" width="100%">
 </picture>
 </details>
 
@@ -55,7 +55,7 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 | Project | Stack | What it is |
 |---|---|---|
 | **TDAM** *(In Progress)* | `Python` `PyTorch` `NLP` `Speech AI` | Real-time AI voice-cloning impersonation detection combining acoustic analysis, call metadata verification, and contextual NLP risk scoring |
-| **AlphaLab** | `Python` `WorldQuant BRAIN` `ace_lib` | End-to-end automated alpha research pipeline for ideation, `ace_lib` batch simulation, and ranking; supported Global Rank 1 Power Pool research |
+| [**AlphaLab**](https://github.com/shinmenxd/AlphaLabs) | `Python` `React` `Tauri` `WorldQuant BRAIN` | Local quantitative research studio and automated alpha pipeline for ideation, simulation, and ranking; supported Global Rank 1 Power Pool research |
 | [**wthme**](https://github.com/shinmenxd/wthme) | `TypeScript` `Next.js` `WebRTC` | Shared Pomodoro study app with study rooms, live presence, chat &amp; WebRTC voice calls, learning log, public stats/CV, and privacy-aware trackers |
 | [**Portfolio-**](https://github.com/shinmenxd/Portfolio-) | `CV` `ML` `Quant` | Full academic &amp; research portfolio covering IISER Bhopal, WorldQuant BRAIN, competitions, and technical skills |
 
