@@ -5,27 +5,27 @@
   
   <text x="20" y="66" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">TypeScript</text>
   <rect x="130" y="57" width="240" height="8" rx="4" fill="#efecf5"/>
-  <rect x="130" y="57" width="97" height="8" rx="4" fill="#b07f5f"/>
-  <text x="450" y="66" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">40.5%</text>
-  <text x="20" y="90" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">JavaScript</text>
+  <rect x="130" y="57" width="111" height="8" rx="4" fill="#b07f5f"/>
+  <text x="450" y="66" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">46.2%</text>
+  <text x="20" y="90" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Python</text>
   <rect x="130" y="81" width="240" height="8" rx="4" fill="#efecf5"/>
-  <rect x="130" y="81" width="93" height="8" rx="4" fill="#5f4b94"/>
-  <text x="450" y="90" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">38.6%</text>
-  <text x="20" y="114" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">CSS</text>
+  <rect x="130" y="81" width="85" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="90" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">35.2%</text>
+  <text x="20" y="114" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">JavaScript</text>
   <rect x="130" y="105" width="240" height="8" rx="4" fill="#efecf5"/>
-  <rect x="130" y="105" width="40" height="8" rx="4" fill="#5f4b94"/>
-  <text x="450" y="114" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">16.6%</text>
-  <text x="20" y="138" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">PowerShell</text>
+  <rect x="130" y="105" width="22" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="114" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">9.0%</text>
+  <text x="20" y="138" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">CSS</text>
   <rect x="130" y="129" width="240" height="8" rx="4" fill="#efecf5"/>
-  <rect x="130" y="129" width="8" height="8" rx="4" fill="#5f4b94"/>
-  <text x="450" y="138" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">3.3%</text>
-  <text x="20" y="162" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">HTML</text>
+  <rect x="130" y="129" width="13" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="138" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">5.5%</text>
+  <text x="20" y="162" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Rust</text>
   <rect x="130" y="153" width="240" height="8" rx="4" fill="#efecf5"/>
-  <rect x="130" y="153" width="4" height="8" rx="4" fill="#5f4b94"/>
-  <text x="450" y="162" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">0.7%</text>
-  <text x="20" y="186" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Inno Setup</text>
+  <rect x="130" y="153" width="5" height="8" rx="4" fill="#5f4b94"/>
+  <text x="450" y="162" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">2.0%</text>
+  <text x="20" y="186" font-size="12" fill="#17151c" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">HTML</text>
   <rect x="130" y="177" width="240" height="8" rx="4" fill="#efecf5"/>
   <rect x="130" y="177" width="4" height="8" rx="4" fill="#5f4b94"/>
-  <text x="450" y="186" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">0.2%</text>
-  <text x="450" y="214" font-size="10.5" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">synced 2026-12-20 09:19 UTC</text>
+  <text x="450" y="186" font-size="12" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">1.1%</text>
+  <text x="450" y="214" font-size="10.5" text-anchor="end" fill="#6b637a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">synced 2026-12-21 10:29 UTC</text>
 </svg>
