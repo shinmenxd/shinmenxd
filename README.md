@@ -55,7 +55,7 @@ I'm **Alok Choudhary**, a second-year **B.Tech** student at **IISER Bhopal** foc
 | Project | Stack | What it is |
 |---|---|---|
 | **TDAM** *(In Progress)* | `Python` `PyTorch` `NLP` `Speech AI` | Real-time AI voice-cloning impersonation detection combining acoustic analysis, call metadata verification, and contextual NLP risk scoring |
-| [**AlphaLab**](https://github.com/shinmenxd/AlphaLabs) | `Python` `React` `Tauri` `WorldQuant BRAIN` | Local quantitative research studio and automated alpha pipeline for ideation, simulation, and ranking; supported Global Rank 1 Power Pool research |
+| [**AlphaLAB**](https://github.com/shinmenxd/AlphaLAB) | `Rust` `Axum` `React` `TypeScript` `WorldQuant BRAIN` | Local quantitative research studio and automated alpha pipeline for ideation, simulation, and ranking; supported Global Rank 1 Power Pool research |
 | [**wthme**](https://github.com/shinmenxd/wthme) | `TypeScript` `Next.js` `WebRTC` | Shared Pomodoro study app with study rooms, live presence, chat &amp; WebRTC voice calls, learning log, public stats/CV, and privacy-aware trackers |
 | [**Portfolio-**](https://github.com/shinmenxd/Portfolio-) | `CV` `ML` `Quant` | Full academic &amp; research portfolio covering IISER Bhopal, WorldQuant BRAIN, competitions, and technical skills |
 
